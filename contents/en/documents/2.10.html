@@ -258,3 +258,11 @@
 <ul>
   <li>Fixed uneven update timing that could cause visible stuttering when the frame rate was close to the TPS, an integer multiple of it, or the TPS divided by an integer, including at startup and after a long frame (<a href="https://github.com/hajimehoshi/ebiten/issues/4015">#4015</a>).</li>
 </ul>
+<h2>v2.10.7</h2>
+<p>Release date: 2026-12-08</p>
+<p><a href="https://github.com/hajimehoshi/ebiten/milestone/164?closed=1">Issues for v2.10.7</a></p>
+<h3>Bug Fixes</h3>
+<ul>
+  <li>Fixed a slowdown where image operations such as <code>WritePixels</code> could wait for the next screen refresh when called from a goroutine other than the one running the game (<a href="https://github.com/hajimehoshi/ebiten/issues/4103">#4103</a>).</li>
+  <li>Fixed an issue in <code>exp/textinput</code> on macOS where the first keystroke of a new IME composition was lost if it also committed the previous conversion (<a href="https://github.com/hajimehoshi/ebiten/issues/4106">#4106</a>).</li>
+</ul>

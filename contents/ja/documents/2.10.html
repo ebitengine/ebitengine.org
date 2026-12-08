@@ -258,3 +258,11 @@
 <ul>
   <li>フレームレートが TPS、その整数倍、または TPS を整数で割った値に近い場合に、更新のタイミングが不均等になり、動きがカクつくことがあった問題の修正。起動時や、処理に時間がかかったフレームの後に発生する場合も含みます (<a href="https://github.com/hajimehoshi/ebiten/issues/4015">#4015</a>)。</li>
 </ul>
+<h2>v2.10.7</h2>
+<p>リリース日: 2026-12-08</p>
+<p><a href="https://github.com/hajimehoshi/ebiten/milestone/164?closed=1">Issues for v2.10.7</a></p>
+<h3>バグ修正</h3>
+<ul>
+  <li>別の goroutine での <code>WritePixels</code> などの画像操作が次の画面更新まで待たされ、処理が遅くなることがあった問題の修正 (<a href="https://github.com/hajimehoshi/ebiten/issues/4103">#4103</a>)。</li>
+  <li>macOS の <code>exp/textinput</code> で、 IME の変換を確定すると同時に次の入力を始めると、その最初のキー入力が失われていた問題の修正 (<a href="https://github.com/hajimehoshi/ebiten/issues/4106">#4106</a>)。</li>
+</ul>
